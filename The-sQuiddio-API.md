@@ -6,6 +6,20 @@
 * Obtain all sQuidd.io 
 
 ## Authentication
+ 
+### Authenticated Requests
+The sQuiddio API uses standard Oauth2 Tokens to authenticate certain requests, specifically:
+* All POST, PATCH (PUT) and DELETE Requests
+* GET Requests for Vessels and User objects
+
+Tokens are associated with individual sQuidd.io Vessels and can be obtained in two ways:
+* Manually, by logging into [squiddio](https://squidd.io) and visiting a boat profile page (in the Dashboard).
+* Programmatically by third-party applications using the standard Oauth2 flow 
+
+Tokens currently expire every 3 months. 
+
+  
+### Unauthenticated Requests
 ## Documentation
 For a list of available endpoints, HTTP methods, parameters etc see: https://squidd.io/apps/v1/api/swagger_doc
 
