@@ -31,7 +31,7 @@ For a JSON document of available endpoints, HTTP methods, parameters etc see: ht
 
 For definitions of key terms see: https://github.com/mauroc/omniauth-squiddio/wiki/API-Definitions
 ## Testing
-To test requests and responses use the interactive console at: https://squidd.io/api_docs.
+To test requests and responses using a special-purpose token use the interactive console at: https://squidd.io/api_docs.
 ## Usage Limits
 There are currently no limits on the number of API requests you can make (though this is subject to change in the future).
 ## API Clients
