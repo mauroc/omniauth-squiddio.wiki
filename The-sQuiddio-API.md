@@ -24,7 +24,7 @@ Tokens currently expire every 3 months.
 
   
 ### Unauthenticated Requests
-All GET requests for content governed by the [Creative Commons Attribution and Share-alike License](https://creativecommons.org/licenses/by-sa/3.0/us/) are not authenticated. This includes the entire repository of sailing Destinations (Marinas, Anchorages etc.) and electronic Navigation Aids.
+All GET requests for content governed by the [Creative Commons Attribution and Share-alike License](https://creativecommons.org/licenses/by-sa/3.0/us/) are **not** authenticated. This includes the entire repository of sailing Destinations (Marinas, Anchorages etc.) and electronic Navigation Aids.
 
 ## Documentation
 For a JSON document of available endpoints, HTTP methods, parameters etc see: https://squidd.io/apps/v1/api/swagger_doc (a JSON viewer plugin is recommended if you access the file in your browser).
