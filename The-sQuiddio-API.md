@@ -1,7 +1,7 @@
 Note: this document is work in progress! We appreciate your patience (and feedback to this Wiki)
 
 ## Overview
-sQuidd.io, the largest repository of navigational information for recreational boaters makes its data available programmatically through a REST API. 
+sQuidd.io, the largest repository of navigational information for recreational boaters in the world, makes its data available programmatically through a REST API. 
  
 ### Sample use cases
 * Obtain list of boats within range of a POI, or another vessel
