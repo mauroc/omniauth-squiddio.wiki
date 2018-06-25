@@ -2,7 +2,7 @@ Welcome to the sQuiddio API wiki!
 ## Overview
 ## Authentication
 ## Documentation
-https://squidd.io/apps/v1/api/swagger_doc
+For a list of available endpoints, HTTP methods, parameters etc see: https://squidd.io/apps/v1/api/swagger_doc
 ## Testing
 https://squidd.io/api_docs
 ## API Clients
