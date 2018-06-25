@@ -18,7 +18,7 @@ The sQuiddio API uses standard Oauth2 Tokens to authenticate certain requests, s
 
 Tokens are associated with individual sQuidd.io Vessels and can be obtained in two ways:
 * Manually, by logging into [squiddio](https://squidd.io) and visiting your boat profile page (in the Dashboard).
-* Programmatically by third-party applications using the standard Oauth2 flow. You can use one of the API Clients below, or write your own Oauth2 process in your application. 
+* Programmatically by third-party applications using the standard Oauth2 flow. You can use one of the API Clients below, or implement your own Oauth2 flow in your application. 
 
 Tokens currently expire every 3 months. 
 
