@@ -37,3 +37,6 @@ There are currently no limits on the number of API requests you can make (though
 https://github.com/mauroc/omniauth-squiddio
 ### Node.js Client
 https://github.com/mauroc/passport-squiddio
+
+## Contributing
+Could I ask for anything more? Your contribution to the two above Client projects, and this Wiki would be wonderful!
