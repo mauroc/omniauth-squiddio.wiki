@@ -1,4 +1,3 @@
-Welcome to the sQuiddio API wiki!
 ## Overview
 ### Sample use cases
 * Obtain list of boats within range of a POI, or another vessel
