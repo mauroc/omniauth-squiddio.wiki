@@ -5,7 +5,7 @@ When requesting a sQuiddio object, the following id constructs are available:
 
 
 ### Vessel object 
-Either of the following:
+Use either of the following:
 
 `squiddio:vesselId:[squiddio vessel id]`
 
@@ -25,19 +25,38 @@ or
 
 `https://squidd.io/apps/v1/api/vessels/imo:mmsi:338197303`
 
+or, for your boat:
+
+`https://squidd.io/apps/v1/api/vessels/self`
+
 ### Point of Interest (POI)
 
-squiddio:poiID:[squiddio place id]
+Use:
+
+`squiddio:poiID:[squiddio place id]`
+
+Examples:
+
+Request POI information for the Treasure Island Marina, San Francisco:
+
+`https://squidd.io/apps/v1/api/resources/squiddio:poiId:1492`
 
 Note: you can find the squiddio place ID in the squiddio URL of the place, e.g. https://squidd.io/places/1492
 ### User
-squiddio:userId:1
+
+Use:
+
+`squiddio:userId:[squiddio user id]`
 
 Special Values:
 
 `ME`: the sQuidd.io user who owns the SELF vessel 
 
+Examples:
 
+Request your own user profile
+
+`https://squidd.io/apps/v1/api/users/me`
 
 
 
