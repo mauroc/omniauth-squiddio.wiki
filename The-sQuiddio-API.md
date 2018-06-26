@@ -4,10 +4,10 @@ Note: this document is work in progress! We appreciate your patience (and feedba
 sQuidd.io, the largest repository of navigational information for recreational boaters in the world, makes its data available programmatically through a REST API. 
  
 ### Sample use cases
-* Obtain list of boats within range of a POI, or another vessel
-* Obtain full profile of a Vessel, including make and model, contact information, LOA, Draft, last reported position etc.
+* Obtain list of boats within range of a POI, or of another vessel
+* Obtain full profile of a Vessel, including make and model, contact information, LOA, draft, last reported position etc.
 * Obtain the most recent position reports of a Vessel
-* Obtain all sQuidd.io 
+* Obtain a list of sQuidd.io Destinations by country/region, near latitude/longitude etc.
 
 ## Authentication
  
