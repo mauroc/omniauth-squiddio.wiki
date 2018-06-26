@@ -17,7 +17,7 @@ The sQuiddio API uses standard Oauth2 Tokens to authenticate certain requests, s
 * GET Requests for Vessel and User objects
 
 Tokens are associated with individual sQuidd.io Vessels and can be obtained in two ways:
-* Manually, by logging into [squiddio](https://squidd.io) and then 
+* Manually, by logging into [squiddio](https://squidd.io) and going to 
 `Dashboard -> [select your boat] -> Edit Boat profile -> APIs`. (**Note**: You currently need to obtain a token by requesting it from [admin@squidd.io](mailto:admin@squidd.io))
 * Programmatically by third-party applications using the standard Oauth2 flow. You can use one of the API Clients below, or implement your own Oauth2 flow in your application. 
 
